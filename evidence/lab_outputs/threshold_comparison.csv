@@ -1,0 +1,4 @@
+threshold,sample_count,true_positive,false_positive,true_negative,false_negative,precision,recall,false_positive_rate,accuracy
+0.3,12,5,4,2,1,0.5556,0.8333,0.6667,0.5833
+0.5,12,4,2,4,2,0.6667,0.6667,0.3333,0.6667
+0.75,12,2,0,6,4,1.0,0.3333,0.0,0.6667

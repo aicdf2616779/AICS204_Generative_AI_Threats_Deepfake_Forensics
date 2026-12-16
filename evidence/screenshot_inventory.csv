@@ -1,0 +1,70 @@
+filename,lab,screenshot_number,width,height,size_bytes
+AICS204-LAB1-002_Updated_System_Check.png.png,1,002,1280,800,114102
+AICS204-LAB1-003_Expanded_Root_Filesystem.png.png,1,003,1280,800,153350
+AICS204-LAB1-004_Dependencies_Verification.png,1,004,1280,800,157881
+AICS204-LAB1-013_SHA256_Evidence_Inventory.png.png,1,013,1280,800,150452
+AICS204-LAB1-014_SHA256_Integrity_Verification.png.png,1,014,1280,800,116253
+AICS204-LAB1-015_Chain_of_Custody_Preparation.png.png,1,015,1280,800,92426
+AICS204-LAB1-016_Completed_Chain_of_Custody.png.png,1,016,1280,800,202670
+AICS204-LAB1-017_Loopback_Status_Server.png.png,1,017,1280,800,148058
+AICS204-LAB1-020_Ubuntu_Loopback_Verification.png.png,1,020,1280,800,61811
+AICS204-LAB2-001_Image_Metadata_Examination.pngScreenshot From 2026-12-05 11-44-11.png,2,001,1280,800,120939
+AICS204-LAB2-001_Image_Metadata_Examination.pngScreenshot From 2026-12-05 11-44-26.png,2,001,1280,800,125093
+AICS204-LAB2-001_Image_Metadata_Examination.pngScreenshot From 2026-12-05 11-44-39.png,2,001,1280,800,124855
+AICS204-LAB2-005_Benign_Adjustment_Control.png.png,2,005,1280,800,132338
+AICS204-LAB2-006_Clean_Recompression_Control.png.png,2,006,1280,800,130057
+AICS204-LAB2-007_Consolidated_Image_Comparison.pngScreenshot From 2026-12-05 12-05-20.png,2,007,1280,800,114128
+AICS204-LAB2-007_Consolidated_Image_Comparison.pngScreenshot From 2026-12-05 12-05-29.png,2,007,1280,800,140952
+AICS204-LAB3-001_Audio_File_Properties.pngScreenshot From 2026-12-05 11-49-46.png,3,001,1280,800,124138
+AICS204-LAB3-001_Audio_File_Properties.pngScreenshot From 2026-12-05 11-50-57.png,3,001,1280,800,105944
+AICS204-LAB3-001_Audio_File_Properties.pngScreenshot From 2026-12-05 11-51-15.png,3,001,1280,800,244963
+AICS204-LAB3-001_Audio_File_Properties.pngScreenshot From 2026-12-05 12-07-44.png,3,001,1280,800,167955
+AICS204-LAB3-002_Audio_Comparison_Results.pngScreenshot From 2026-12-05 12-16-59.png,3,002,1280,800,111679
+AICS204-LAB3-002_Audio_Comparison_Results.pngScreenshot From 2026-12-05 12-17-07.png,3,002,1280,800,99280
+AICS204-LAB3-003_Video_Triage_Script_Inspection.png.png,3,003,1280,800,132452
+AICS204-LAB3-004_Video_File_Properties.pngScreenshot From 2026-12-05 12-24-47.png,3,004,1280,800,117761
+AICS204-LAB3-004_Video_File_Properties.pngScreenshot From 2026-12-05 12-25-02.png,3,004,1280,800,111366
+AICS204-LAB3-004_Video_File_Properties.pngScreenshot From 2026-12-05 12-25-10.png,3,004,1280,800,131558
+AICS204-LAB3-005_Video_Frame_Comparison.png.png,3,005,1280,800,98908
+AICS204-LAB3-006_Multimodal_Results_Summary.png.png,3,006,1280,800,113889
+AICS204-LAB4-001_Provenance_Script_and_Manifest.png1.png,4,001,1280,800,151777
+AICS204-LAB4-001_Provenance_Script_and_Manifest.png2.png,4,001,1280,800,124486
+AICS204-LAB4-001_Provenance_Script_and_Manifest.png3.png,4,001,1280,800,126855
+AICS204-LAB4-002_Provenance_Verification_Results.png1.png,4,002,1280,800,128359
+AICS204-LAB4-002_Provenance_Verification_Results.png2.png,4,002,1280,800,134758
+AICS204-LAB4-003_Independent_SHA256_Verification.png.png,4,003,1280,800,93020
+AICS204-LAB4-006_Synthetic_Detector_Validation.png1.png,4,006,1280,800,161182
+AICS204-LAB4-006_Synthetic_Detector_Validation.png2.png,4,006,1280,800,139343
+AICS204-LAB4-006_Synthetic_Detector_Validation.png3.png,4,006,1280,800,132605
+AICS204-LAB4-007_Threshold_Comparison.png.png,4,007,1280,800,119567
+AICS204-LAB4-008_Verified_Lab4_Results.png,4,008,1280,800,154595
+AICS204-LAB4-009_Manifest_and_C2PA_Limitations.png,4,009,1280,800,131432
+AICS204-LAB4-010_Provenance_Findings.png,4,010,1280,800,151484
+AICS204-LAB4-011_Final_Project_Verification.png,4,011,1280,800,135094
+AICS204-LAB4-011_Final_Project_Verification.png1.png,4,011,1280,800,202655
+AICS204-LAB4-011_Final_Project_Verification.png2.png,4,011,1280,800,252373
+Screenshot From 2026-12-04 11-48-58.png,,,1280,800,75854
+Screenshot From 2026-12-04 11-49-13.png,,,1280,800,121867
+Screenshot From 2026-12-05 11-00-07.png,,,1280,800,108864
+Screenshot From 2026-12-05 11-17-05.png,,,1280,800,136556
+Screenshot From 2026-12-05 11-17-17.png,,,1280,800,127424
+Screenshot From 2026-12-05 11-18-02.png,,,1280,800,129808
+Screenshot From 2026-12-05 11-19-47.png,,,1280,800,156183
+Screenshot From 2026-12-05 11-21-19.png,,,1280,800,134958
+Screenshot From 2026-12-05 11-21-39.png,,,1280,800,144590
+Screenshot From 2026-12-05 11-42-59.png,,,1280,800,170131
+Screenshot From 2026-12-05 12-09-15.png,,,1280,800,117343
+Screenshot From 2026-12-05 12-09-27.png,,,1280,800,121916
+Screenshot From 2026-12-05 12-09-39.png,,,1280,800,123949
+Screenshot From 2026-12-05 12-09-48.png,,,1280,800,128221
+Screenshot From 2026-12-05 12-47-52.png,,,1280,800,87341
+Screenshot From 2026-12-05 12-49-15.png,,,1280,800,82079
+Screenshot From 2026-12-05 12-49-59.png,,,1280,800,158074
+Screenshot From 2026-12-05 12-54-23.png,,,1280,800,122017
+Screenshot From 2026-12-05 12-54-30.png,,,1280,800,117574
+Screenshot From 2026-12-05 13-03-54.png,,,1280,800,103120
+Screenshot From 2026-12-05 13-04-43.png,,,1280,800,135965
+Screenshot From 2026-12-05 13-07-07.png,,,1280,800,124655
+Screenshot From 2026-12-05 13-09-32.png,,,1280,800,134657
+Screenshot From 2026-12-05 13-14-39.png,,,1280,800,193711
+Screenshot From 2026-12-05 13-14-46.png,,,1280,800,196021

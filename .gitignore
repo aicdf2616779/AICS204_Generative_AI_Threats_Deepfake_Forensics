@@ -1,0 +1,30 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and private keys
+.env
+*.pem
+*.key
+id_rsa
+id_ed25519
+.ssh/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Course documents (keep local unless submission requires them)
+ICDFA_AICS204_Practical_Laboratory_Assessment_Brief.docx
+ICDFA_AICS204_Student_Training_Manual.docx
+
+# Local backups
+README_original_backup.md
